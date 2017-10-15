@@ -1,0 +1,3 @@
+Para que o envio de email via gmail seja possível, deve ativar a opção => "Permitir aplicativos menos seguros"...
+caminho para chegar nessa opção é: 
+no seu gmail vá em configurações => contas e importação => outra configurações da conta do google =>  "apps com acesso a conta" e ative a opção => Permitir aplicativos menos seguros.
